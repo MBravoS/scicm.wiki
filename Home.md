@@ -7,6 +7,7 @@ New to SciCM? Our [quick guide](https://github.com/MBravoS/scicm/wiki/Quick-Guid
 SciCM is code-wise a small package, for this reason we have opted to simply provide the code documentation in [this wiki](https://github.com/MBravoS/scicm/wiki/Code-Documentation). Examples and _viscm_ for all colour maps are available in this documentation.
 
 ## How to choose which colour map to use
+In SciCM we have included a wide variety of colour maps, second only to _matplotlib_'s by number of colour maps, so it can become easily confusing to choose one. While we do not claim that there is a singular right colour map for any particular data visualisation, there is a family of colour maps that are right for how you want to present your data. The [following guide](https://github.com/MBravoS/scicm/wiki/How-to-choose-which-colour-map-to-use) explains the design rationale, and hence use case, of all colour maps included in SciCM. While we do not cover colour maps offered in other librabies, the same principles should still apply.
 
 ## Relevant links
 

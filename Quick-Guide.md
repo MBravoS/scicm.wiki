@@ -42,7 +42,7 @@ plt.show()
 
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/cmap_example.png" width="300">
+    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/cmap_example.png" width="800">
 </p>
 
 ## Using the colour map manipulation tools

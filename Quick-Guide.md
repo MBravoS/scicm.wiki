@@ -17,12 +17,32 @@ The colour map objects are also accessible through the `scicm.cm` submodule, e.g
 The following code snippet shows this different call methods in practise:
 
 ```
+import scicm
+import numpy as np
+import matplotlib.pyplot as plt
 
+# Generating random data
+rng=np.random.default_rng()
+x=rng.multivariate_normal((0,0),((0.5,0.1),(0.1,0.3)),10000)
+y=x[:,1]
+x=x[:,0]
+
+# Creating figure
+fig,axes=plt.subplots(nrows=2,ncols=2,figsize=(12,12),gridspec_kw=dict(wspace=0.0,hspace=0.0))
+axes[0,0].hexbin(x,y,lw=0,cmap='scicm.Stone',gridsize=80)
+axes[0,1].hexbin(x,y,lw=0,cmap='scicm.Stone_r',gridsize=80)
+axes[1,0].hexbin(x,y,lw=0,cmap=scicm.cm.BkR,gridsize=80)
+axes[1,1].hexbin(x,y,lw=0,cmap='scicm.RkB',gridsize=80)
+for ax in axes.flatten():
+    ax.set_xlim(np.min(x),np.max(x))
+    ax.set_ylim(np.min(y),np.max(y))
+    ax.set_axis_off()
+plt.show()
 ```
 
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/MBravoS/scicm/devel_matias/images/logo.png" width="300">
+    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/cmap_example.png" width="300">
 </p>
 
 ## Using the colour map manipulation tools

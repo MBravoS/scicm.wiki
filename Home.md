@@ -1,6 +1,7 @@
 Welcome to the SciCM wiki!
 
 ## Quick guide
+New to SciCM? Our [quick guide](https://github.com/MBravoS/scicm/wiki/Quick-Guide) will get you started in no time!
 
 ## Code Documentation
 

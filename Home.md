@@ -4,6 +4,7 @@ Welcome to the SciCM wiki!
 New to SciCM? Our [quick guide](https://github.com/MBravoS/scicm/wiki/Quick-Guide) will get you started in no time!
 
 ## Code Documentation
+SciCM is code-wise a small package, for this reason we have opted to simply provide the code documentation in [this wiki](https://github.com/MBravoS/scicm/wiki/Code-Documentation). Examples and _viscm_ for all colour maps are available in this documentation.
 
 ## How to choose which colour map to use
 

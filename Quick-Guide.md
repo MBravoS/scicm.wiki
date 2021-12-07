@@ -16,4 +16,13 @@ While perhaps not necessary, we believe this is better than trying to remember w
 The colour map objects are also accessible through the `scicm.cm` submodule, e.g., `scicm.cm.Stone` returns the colour map object for the Stone colour map.
 The following code snippet shows this different call methods in practise:
 
+```
+
+```
+
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/MBravoS/scicm/devel_matias/images/logo.png" width="300">
+</p>
+
 ## Using the colour map manipulation tools

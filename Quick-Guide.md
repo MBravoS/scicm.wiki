@@ -40,9 +40,74 @@ for ax in axes.flatten():
 plt.show()
 ```
 
-
 <p align="center">
     <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/cmap_example.png" width="800">
 </p>
 
 ## Using the colour map manipulation tools
+
+```
+shortMagma=scicm.tools.crop('magma',0.4,1.0)
+
+fig,axes=plt.subplots(nrows=1,ncols=2,figsize=(12,6),gridspec_kw=dict(wspace=0.0,hspace=0.0))
+axes[0].hexbin(x,y,lw=0,cmap='magma',gridsize=40)
+axes[0].set_title('magna',fontsize=25,path_effects=[pe.withStroke(linewidth=2,foreground='w')])
+axes[1].hexbin(x,y,lw=0,cmap=shortMagma,gridsize=40)
+axes[1].set_title('shortened magna',fontsize=25,path_effects=[pe.withStroke(linewidth=2,foreground='w')])
+for ax in axes.flatten():
+    ax.set_xlim(np.min(x),np.max(x))
+    ax.set_ylim(np.min(y),np.max(y))
+    ax.set_axis_off()
+plt.tight_layout()
+plt.show()
+```
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/tools_example_1.png" width="800">
+</p>
+
+```
+BgreyG=scicm.tools.merge(['scicm.BgreyY','scicm.PgreyG'],[0.5])
+
+fig,axes=plt.subplots(nrows=1,ncols=3,figsize=(18,6),gridspec_kw=dict(wspace=0.0,hspace=0.0))
+axes[0].hexbin(x,y,lw=0,cmap='scicm.BgreyY',gridsize=40)
+axes[0].set_title('scicm.BgreyY',fontsize=25,path_effects=[pe.withStroke(linewidth=2,foreground='w')])
+axes[1].hexbin(x,y,lw=0,cmap=BgreyG,gridsize=40)
+axes[1].set_title('BgreyG',fontsize=25,path_effects=[pe.withStroke(linewidth=2,foreground='w')])
+axes[2].hexbin(x,y,lw=0,cmap='scicm.PgreyG',gridsize=40)
+axes[2].set_title('scicm.PgreyG',fontsize=25,path_effects=[pe.withStroke(linewidth=2,foreground='w')])
+for ax in axes.flatten():
+    ax.set_xlim(np.min(x),np.max(x))
+    ax.set_ylim(np.min(y),np.max(y))
+    ax.set_axis_off()
+plt.tight_layout()
+plt.show()
+```
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/tools_example_2.png" width="1200">
+</p>
+
+```
+diverging_BgreyG=scicm.tools.stitch(['scicm.RgreyB_r','scicm.PgreyG'],[[0,0.5],[0.5,1]],[0.5],name_newcmap='custom.diverging_BgreyG')
+
+fig,axes=plt.subplots(nrows=2,ncols=2,figsize=(12,12),gridspec_kw=dict(wspace=0.0))
+axes[0,0].hexbin(x,y,lw=0,cmap='scicm.RgreyB_r',gridsize=40)
+axes[0,0].set_title('scicm.RgreyB_r',fontsize=25,path_effects=[pe.withStroke(linewidth=2,foreground='w')])
+axes[1,0].hexbin(x,y,lw=0,cmap='custom.diverging_BgreyG',gridsize=40)
+axes[1,0].set_title('custom.diverging_BgreyG',fontsize=25,path_effects=[pe.withStroke(linewidth=2,foreground='w')])
+axes[0,1].hexbin(x,y,lw=0,cmap='scicm.PgreyG',gridsize=40)
+axes[0,1].set_title('scicm.PgreyG',fontsize=25,path_effects=[pe.withStroke(linewidth=2,foreground='w')])
+axes[1,1].hexbin(x,y,lw=0,cmap='scicm.BkG',gridsize=40)
+axes[1,1].set_title('scicm.BkG',fontsize=25,path_effects=[pe.withStroke(linewidth=2,foreground='w')])
+for ax in axes.flatten():
+    ax.set_xlim(np.min(x),np.max(x))
+    ax.set_ylim(np.min(y),np.max(y))
+    ax.set_axis_off()
+plt.tight_layout()
+plt.show()
+```
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/tools_example_3.png" width="800">
+</p>

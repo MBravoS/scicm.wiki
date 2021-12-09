@@ -45,6 +45,10 @@ plt.show()
 </p>
 
 ## Using the colour map manipulation tools
+SciCM also includes three tools for colour map manipulation, all part of the `scicm.tools` submodule.
+All of these functions can take colour map objects or strings with the names registered with matplotlib.
+The simplest one is `scicm.tools.crop`, which takes one colour map and returns a cropped copy of it.
+In the following example we take a crop from the _matplotlib_ magma colour map.
 
 ```
 shortMagma=scicm.tools.crop('magma',0.4,1.0)
@@ -65,6 +69,10 @@ plt.show()
 <p align="center">
     <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/tools_example_1.png" width="800">
 </p>
+
+Another tool is `scicm.tools.merge`, which takes _n_ number of colour maps and transitions from one to the next at the specified _n_-1 transition points.
+It is important to note that the product merging two perceptually uniform colour maps will likely not be perceptually uniform, so particular care must be taken when using this tool.
+For the example here, we are taking SciCM's BgreyY and PgreyG colour maps and merging them to produce a colour map that goes from blue to grey to green:
 
 ```
 BgreyG=scicm.tools.merge(['scicm.BgreyY','scicm.PgreyG'],[0.5])
@@ -88,8 +96,13 @@ plt.show()
     <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/tools_example_2.png" width="1200">
 </p>
 
+The last tool is `scicm.tools.stitch`, which is a generalised version of `scicm.tools.merge`.
+It allows to control the range taken from each colour map, which is then compresed or streched to span the specified range in the output colour map.
+Even more so than with `scicm.tools.merge`, this tools can easily lead to perceptually non-uniform colour maps, for those interested in using this tool we suggest first reading our design on colour map manipulation (to be created).
+Here we give as example the creation of a version of SciCM's BkG with reduced dynamic range, using as source the RgreyB and PgreyG colour maps:
 ```
-diverging_BgreyG=scicm.tools.stitch(['scicm.RgreyB_r','scicm.PgreyG'],[[0,0.5],[0.5,1]],[0.5],name_newcmap='custom.diverging_BgreyG')
+diverging_BgreyG=scicm.tools.stitch(['scicm.RgreyB_r','scicm.PgreyG'],[[0,0.5],[0.5,1]],[0.5],
+                                    name_newcmap='custom.diverging_BgreyG')
 
 fig,axes=plt.subplots(nrows=2,ncols=2,figsize=(12,12),gridspec_kw=dict(wspace=0.0))
 axes[0,0].hexbin(x,y,lw=0,cmap='scicm.RgreyB_r',gridsize=40)

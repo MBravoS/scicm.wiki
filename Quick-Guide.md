@@ -41,7 +41,7 @@ plt.show()
 ```
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/cmap_example.png" width="800">
+    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/cmap_example.png" width="600">
 </p>
 
 ## Using the colour map manipulation tools
@@ -67,7 +67,7 @@ plt.show()
 ```
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/tools_example_1.png" width="800">
+    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/tools_example_1.png" width="600">
 </p>
 
 Another tool is `scicm.tools.merge`, which takes _n_ number of colour maps and transitions from one to the next at the specified _n_-1 transition points.
@@ -93,7 +93,7 @@ plt.show()
 ```
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/tools_example_2.png" width="1200">
+    <img src="https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/tools_example_2.png" width="900">
 </p>
 
 The last tool is `scicm.tools.stitch`, which is a generalised version of `scicm.tools.merge`.

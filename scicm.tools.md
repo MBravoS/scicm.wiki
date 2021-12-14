@@ -1,6 +1,6 @@
 ## scicm.tools.crop(cmapin,vmin=0.0,vmax=1.0,name_newcmap=None) [[source]](https://github.com/MBravoS/scicm/blob/master/scicm/tools.py#L7)
 
-Crop colourmap between vmin/vmax values. Can also register the new colourmap with _matplotlib_.
+Crop colour map between vmin/vmax values. Can also register the new colour map with _matplotlib_.
 
 Call signature:
 
@@ -9,11 +9,11 @@ Call signature:
 ### Parameters:
 &nbsp;&nbsp;&nbsp;&nbsp;_**cmapin: str or object**_
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A string with the name of the colourmap or the colourmap object.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A string with the name of the colour map or the colour map object.
 
 &nbsp;&nbsp;&nbsp;&nbsp;_**vmin/vmax: float, optional**_
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If given, the normalised low/high limits to select from the source colourmap. Values must be in the [0,1] range and `vmin<vmax`. Defaults to `vmin=0` and `vmax=1` (i.e., returns the input colourmap).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If given, the normalised low/high limits to select from the source colour map. Values must be in the [0,1] range and `vmin<vmax`. Defaults to `vmin=0` and `vmax=1` (i.e., returns the input colour map).
 
 &nbsp;&nbsp;&nbsp;&nbsp;_**name_newcmap: str, optional**_
 
@@ -28,7 +28,7 @@ Call signature:
 <br><br>
 ## scicm.tools.stitch(cmapinlist,vlims,tpoints,name_newcmap='newcmap') [[source]](https://github.com/MBravoS/scicm/blob/master/scicm/tools.py#L41)
 
-Crop colourmap between vmin/vmax values. Can also register the new colourmap with matplotlib.
+Crop colour map between vmin/vmax values. Can also register the new colour map with matplotlib.
 
 Call signature:
 

@@ -22,14 +22,15 @@ Each of the pages contains two figures for the corresponding colour map. The fir
 | cmap1 | cmap2 | cmap3 | cmap4 |
 
 | Diverging (black) | Diverging (white) | Segmented | Isoluminant | Miscellaneous |
-| --- | --- | --- | --- | --- | --- | --- |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 | cmap6 | cmap7 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 | cmap6 | cmap7 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 | cmap6 | cmap7 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 | cmap6 | cmap7 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 | cmap6 | cmap7 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 | cmap6 | cmap7 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 | cmap6 | cmap7 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 | cmap6 | cmap7 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 | cmap6 | cmap7 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 | cmap6 | cmap7 |
+| --- | --- | --- | --- | --- |
+| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
+| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
+| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
+| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
+| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
+| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
+| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
+| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
+| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
+| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
+| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |

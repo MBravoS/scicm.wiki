@@ -2,7 +2,7 @@
 
 [scicm.tools](https://github.com/MBravoS/scicm/wiki/scicm.tools)
 * [scicm.tools.crop](https://github.com/MBravoS/scicm/wiki/scicm.tools)
-* [scicm.tools.merge](https://github.com/MBravoS/scicm/wiki/scicm.tools)
+* [scicm.tools.merge](https://github.com/MBravoS/scicm/wiki/scicm.tools#scicm.tools.merge)
 
 ## Colour maps
 Each of the pages contains two figures for the corresponding colour map. The first figure shows four different representative example uses of the colour map, and the second shows the _viscm_ visualisation for the map (for assessment of linearity and colourblind-friendliness).

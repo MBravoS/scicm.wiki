@@ -27,7 +27,7 @@ Call signature:
 
 
 <br><br>
-## scicm.tools.merge(cmapin,vmin=0.0,vmax=1.0,name_newcmap=None) [[source]](https://github.com/MBravoS/scicm/blob/master/scicm/tools.py#L1)
+## scicm.tools.merge
 
 Crop colourmap between vmin/vmax values. Can also register the new colourmap with matplotlib.
 

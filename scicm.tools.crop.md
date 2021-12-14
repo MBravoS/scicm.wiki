@@ -24,4 +24,3 @@ Call signature:
 &nbsp;&nbsp;&nbsp;&nbsp;_**matplotlib.colors.LinearSegmentedColormap**_
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Colour map object with the new colour map.
-

@@ -98,7 +98,7 @@ plt.show()
 
 The last tool is `scicm.tools.stitch`, which is a generalised version of `scicm.tools.merge`.
 It allows to control the range taken from each colour map, which is then compresed or streched to span the specified range in the output colour map.
-Even more so than with `scicm.tools.merge`, this tools can easily lead to perceptually non-uniform colour maps, for those interested in using this tool we suggest first reading our design on colour map manipulation (to be created).
+Even more so than with `scicm.tools.merge`, this tools can easily lead to perceptually non-uniform colour maps, for those interested in using this tool we suggest first reading our design on colour map manipulation (coming soon).
 Here we give as example the creation of a version of SciCM's BkG with reduced dynamic range, using as source the RgreyB and PgreyG colour maps:
 ```
 diverging_BgreyG=scicm.tools.stitch(['scicm.RgreyB_r','scicm.PgreyG'],[[0,0.5],[0.5,1]],[0.5],

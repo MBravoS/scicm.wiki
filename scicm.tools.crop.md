@@ -1,5 +1,3 @@
-# scicm.tools.crop
-
 ### scicm.tools.crop(cmapin,vmin=0.0,vmax=1.0,name_newcmap=None)
 
 Crop colourmap between vmin/vmax values. Can also register the new colourmap with matplotlib.

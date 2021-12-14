@@ -26,7 +26,7 @@ Call signature:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Colour map object with the new colour map.
 
 <br><br>
-## scicm.tools.stitch(cmapinlist,vlims,tpoints,name_newcmap='newcmap')
+## scicm.tools.stitch(cmapinlist,vlims,tpoints,name_newcmap='newcmap') [[source]](https://github.com/MBravoS/scicm/blob/master/scicm/tools.py#L41)
 
 Crop colourmap between vmin/vmax values. Can also register the new colourmap with matplotlib.
 

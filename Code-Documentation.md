@@ -10,16 +10,16 @@ Each of the pages contains two figures for the corresponding colour map. The fir
 
 | Monochromatic | Soft | Bichromatic | Bichromatic (grey transition) |
 | --- | --- | --- | --- |
-| Blue    | B2P | cmap3 | cmap4 |
-| Cyan    | B2T | cmap3 | cmap4 |
-| Green   | G2Y | cmap3 | cmap4 |
-| Magenta | M2R | cmap3 | cmap4 |
-| Orange  | O2Y | cmap3 | cmap4 |
-| Purple  | P2M | cmap3 | cmap4 |
-| Red     | R2O | cmap3 | cmap4 |
-| Stone   | T2G | cmap3 | cmap4 |
-| Teal    |     | cmap3 | cmap4 |
-| Yellow  |     | cmap3 | cmap4 |
+| Blue    | B2P | SoftBlue    | cmap4 |
+| Cyan    | B2T | SoftGreen   | cmap4 |
+| Green   | G2Y | SoftMagenta | cmap4 |
+| Magenta | M2R | SoftOrange  | cmap4 |
+| Orange  | O2Y | SoftPurple  | cmap4 |
+| Purple  | P2M | SoftRed     | cmap4 |
+| Red     | R2O | SoftTeal    | cmap4 |
+| Stone   | T2G | SoftYellow  | cmap4 |
+| Teal    |     |             | cmap4 |
+| Yellow  |     |             | cmap4 |
 
 | Diverging (black) | Diverging (white) | Segmented | Isoluminant | Miscellaneous |
 | --- | --- | --- | --- | --- |

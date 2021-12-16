@@ -10,27 +10,35 @@ Each of the pages contains two figures for the corresponding colour map. The fir
 
 | Monochromatic | Soft | Bichromatic | Bichromatic (grey transition) |
 | --- | --- | --- | --- |
-| Blue    | B2P | SoftBlue    | cmap4 |
-| Cyan    | B2T | SoftGreen   | cmap4 |
-| Green   | G2Y | SoftMagenta | cmap4 |
-| Magenta | M2R | SoftOrange  | cmap4 |
-| Orange  | O2Y | SoftPurple  | cmap4 |
-| Purple  | P2M | SoftRed     | cmap4 |
-| Red     | R2O | SoftTeal    | cmap4 |
-| Stone   | T2G | SoftYellow  | cmap4 |
-| Teal    |     |             | cmap4 |
-| Yellow  |     |             | cmap4 |
+| Blue    | B2P | SoftBlue    | BgreyY |
+| Cyan    | B2T | SoftGreen   | PgreyG |
+| Green   | G2Y | SoftMagenta | RgreyB |
+| Magenta | M2R | SoftOrange  | TgreyM |
+| Orange  | O2Y | SoftPurple  |        |
+| Purple  | P2M | SoftRed     |        |
+| Red     | R2O | SoftTeal    |        |
+| Stone   | T2G | SoftYellow  |        |
+| Teal    |     |             |        |
+| Yellow  |     |             |        |
 
-| Diverging (black) | Diverging (white) | Segmented | Isoluminant | Miscellaneous |
+| Diverging (black) | Diverging (white) | Segmented | Miscellaneous |
 | --- | --- | --- | --- | --- |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
-| cmap1 | cmap2 | cmap3 | cmap4 | cmap5 |
+| BkG | BwG | Blue2080    | iso1     |
+| BkO | BwM | Green2080   | iso2     |
+| BkR | BwO | Magenta2080 | Day      |
+| BkT | BwR | Orange2080  | Night    |
+| BkY | GwM | Purple2080  | Garnet   |
+| GkM | GwP | Red2080     | Ripe     |
+| GkP | PwM | Teal2080    | Tropical |
+| OkM | RwM | Yellow2080  |          |
+| PkM | RwP | Quartile    |          |
+| PkO | TwG |             |          |
+| PkR | TwO |             |          |
+| PkY | TwR |             |          |
+| TkG |     |             |          |
+| TkO |     |             |          |
+| TkP |     |             |          |
+| TkR |     |             |          |
+| TkY |     |             |          |
+| YkB |     |             |          |
+| YkM |     |             |          |

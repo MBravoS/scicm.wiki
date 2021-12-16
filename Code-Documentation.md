@@ -22,7 +22,7 @@ Each of the pages contains two figures for the corresponding colour map. The fir
 | Yellow  |     |             |        |
 
 | Diverging (black) | Diverging (white) | Segmented | Miscellaneous |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | BkG | BwG | Blue2080    | iso1     |
 | BkO | BwM | Green2080   | iso2     |
 | BkR | BwO | Magenta2080 | Day      |

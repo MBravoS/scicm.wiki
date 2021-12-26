@@ -8,16 +8,16 @@
 ## Colour maps
 Each of the pages contains two figures for the corresponding colour map. The first figure shows four different representative example uses of the colour map, and the second shows the _viscm_ visualisation for the map (for assessment of linearity and colourblind-friendliness).
 
-| [Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps) | Soft | Bichromatic | Bichromatic (grey transition) |
+| [Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps) | [Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps) | Bichromatic | Bichromatic (grey transition) |
 | --- | --- | --- | --- |
-| [Blue](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmblue)    | B2P | SoftBlue    | BgreyY |
-| [Cyan](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmcyan)    | B2T | SoftGreen   | PgreyG |
-| [Green](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmgreen)   | G2Y | SoftMagenta | RgreyB |
-| [Magenta](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmmagenta) | M2R | SoftOrange  | TgreyM |
-| [Orange](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmorange)  | O2Y | SoftPurple  |        |
-| [Purple](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmpurple)  | P2M | SoftRed     |        |
-| [Red](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmred)     | R2O | SoftTeal    |        |
-| [Stone](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmstone)   | T2G | SoftYellow  |        |
+| [Blue](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmblue)    | [SoftBlue](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftblue)    | B2P | BgreyY |
+| [Cyan](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmcyan)    | [SoftGreen](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftgreen)   | B2T | PgreyG |
+| [Green](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmgreen)   | [SoftMagenta](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftmagenta) | G2Y | RgreyB |
+| [Magenta](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmmagenta) | [SoftOrange](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftorange)  | M2R | TgreyM |
+| [Orange](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmorange)  | [SoftPurple](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftpurple)  | O2Y |        |
+| [Purple](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmpurple)  | [SoftRed](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftred)     | P2M |        |
+| [Red](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmred)     | [SoftTeal](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftteal)    | R2O |        |
+| [Stone](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmstone)   | [SoftYellow](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftyellow)  | T2G |        |
 | [Teal](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmteal)    |     |             |        |
 | [Yellow](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmyellow)  |     |             |        |
 

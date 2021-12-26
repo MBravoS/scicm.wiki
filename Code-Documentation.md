@@ -21,24 +21,24 @@ Each of the pages contains two figures for the corresponding colour map. The fir
 | [Teal](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmteal)    |     |             |        |
 | [Yellow](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmyellow)  |     |             |        |
 
-| Diverging (black midpoint) | Diverging (white midpoint) | Segmented | Miscellaneous |
+| [Diverging (black midpoint)](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps) | Diverging (white midpoint) | Segmented | Miscellaneous |
 | --- | --- | --- | --- |
-| BkG | BwG | Blue2080    | iso1     |
-| BkO | BwM | Green2080   | iso2     |
-| BkR | BwO | Magenta2080 | Day      |
-| BkT | BwR | Orange2080  | Night    |
-| BkY | GwM | Purple2080  | Garnet   |
-| GkM | GwP | Red2080     | Ripe     |
-| GkP | PwM | Teal2080    | Tropical |
-| OkM | RwM | Yellow2080  |          |
-| PkM | RwP | Quartile    |          |
-| PkO | TwG |             |          |
-| PkR | TwO |             |          |
-| PkY | TwR |             |          |
-| TkG |     |             |          |
-| TkO |     |             |          |
-| TkP |     |             |          |
-| TkR |     |             |          |
-| TkY |     |             |          |
-| YkB |     |             |          |
-| YkM |     |             |          |
+| [BkG](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmbkg) | BwG | Blue2080    | iso1     |
+| [BkO](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmbko) | BwM | Green2080   | iso2     |
+| [BkR](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmbkr) | BwO | Magenta2080 | Day      |
+| [BkT](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmbkt) | BwR | Orange2080  | Night    |
+| [BkY](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmbky) | GwM | Purple2080  | Garnet   |
+| [GkM](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmgkm) | GwP | Red2080     | Ripe     |
+| [GkP](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmgkp) | PwM | Teal2080    | Tropical |
+| [OkM](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmokm) | RwM | Yellow2080  |          |
+| [PkM](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmpkm) | RwP | Quartile    |          |
+| [PkO](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmpko) | TwG |             |          |
+| [PkR](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmpkr) | TwO |             |          |
+| [PkY](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmpky) | TwR |             |          |
+| [TkG](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmtkg) |     |             |          |
+| [TkO](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmtko) |     |             |          |
+| [TkP](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmtkp) |     |             |          |
+| [TkR](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmtkr) |     |             |          |
+| [TkY](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmtky) |     |             |          |
+| [YkB](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmykb) |     |             |          |
+| [YkM](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps#scicmcmykm) |     |             |          |

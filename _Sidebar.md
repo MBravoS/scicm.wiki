@@ -1,3 +1,8 @@
 * [Quick Start](https://github.com/MBravoS/scicm/wiki/Quick-Start)
+    * [Installation](https://github.com/MBravoS/scicm/wiki/Quick-Start#installation)
+    * [Using the colour maps](https://github.com/MBravoS/scicm/wiki/Quick-Start#using-the-colour-maps)
+    * [Using the colour map manipulation tools](https://github.com/MBravoS/scicm/wiki/Quick-Start#using-the-colour-map-manipulation-tools)
 * [Code Documentation](https://github.com/MBravoS/scicm/wiki/Code-Documentation)
+    * [Colour map manipulation tools](https://github.com/MBravoS/scicm/wiki/Code-Documentation#colour-map-manipulation-tools)
+    * [Colour maps](https://github.com/MBravoS/scicm/wiki/Code-Documentation#colour-maps)
 * [How to choose which colour map to use](https://github.com/MBravoS/scicm/wiki/How-to-choose-which-colour-map-to-use)

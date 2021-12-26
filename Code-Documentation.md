@@ -8,7 +8,7 @@
 ## Colour maps
 Each of the pages contains two figures for the corresponding colour map. The first figure shows four different representative example uses of the colour map, and the second shows the _viscm_ visualisation for the map (for assessment of linearity and colourblind-friendliness).
 
-| [Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps) | [Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps) | Bichromatic | Bichromatic (grey transition) |
+| [Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps) | [Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps) | Bichromatic | Bichromatic (grey midpoint) |
 | --- | --- | --- | --- |
 | [Blue](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmblue)    | [SoftBlue](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftblue)    | B2P | BgreyY |
 | [Cyan](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmcyan)    | [SoftGreen](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftgreen)   | B2T | PgreyG |
@@ -21,7 +21,7 @@ Each of the pages contains two figures for the corresponding colour map. The fir
 | [Teal](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmteal)    |     |             |        |
 | [Yellow](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmyellow)  |     |             |        |
 
-| Diverging (black) | Diverging (white) | Segmented | Miscellaneous |
+| Diverging (black midpoint) | Diverging (white midpoint) | Segmented | Miscellaneous |
 | --- | --- | --- | --- |
 | BkG | BwG | Blue2080    | iso1     |
 | BkO | BwM | Green2080   | iso2     |

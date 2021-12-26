@@ -8,18 +8,18 @@
 ## Colour maps
 Each of the pages contains two figures for the corresponding colour map. The first figure shows four different representative example uses of the colour map, and the second shows the _viscm_ visualisation for the map (for assessment of linearity and colourblind-friendliness).
 
-| Monochromatic | Soft | Bichromatic | Bichromatic (grey transition) |
+| [Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps) | Soft | Bichromatic | Bichromatic (grey transition) |
 | --- | --- | --- | --- |
-| Blue    | B2P | SoftBlue    | BgreyY |
-| Cyan    | B2T | SoftGreen   | PgreyG |
-| Green   | G2Y | SoftMagenta | RgreyB |
-| Magenta | M2R | SoftOrange  | TgreyM |
-| Orange  | O2Y | SoftPurple  |        |
-| Purple  | P2M | SoftRed     |        |
-| Red     | R2O | SoftTeal    |        |
-| Stone   | T2G | SoftYellow  |        |
-| Teal    |     |             |        |
-| Yellow  |     |             |        |
+| [Blue](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmblue)    | B2P | SoftBlue    | BgreyY |
+| [Cyan](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmcyan)    | B2T | SoftGreen   | PgreyG |
+| [Green](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmgreen)   | G2Y | SoftMagenta | RgreyB |
+| [Magenta](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmmagenta) | M2R | SoftOrange  | TgreyM |
+| [Orange](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmorange)  | O2Y | SoftPurple  |        |
+| [Purple](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmpurple)  | P2M | SoftRed     |        |
+| [Red](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmred)     | R2O | SoftTeal    |        |
+| [Stone](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmstone)   | T2G | SoftYellow  |        |
+| [Teal](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmteal)    |     |             |        |
+| [Yellow](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmyellow)  |     |             |        |
 
 | Diverging (black) | Diverging (white) | Segmented | Miscellaneous |
 | --- | --- | --- | --- |

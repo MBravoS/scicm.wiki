@@ -1,3 +1,4 @@
+* [Home](https://github.com/MBravoS/scicm/wiki)
 * [Quick Start](https://github.com/MBravoS/scicm/wiki/Quick-Start)
     * [Installation](https://github.com/MBravoS/scicm/wiki/Quick-Start#installation)
     * [Using the colour maps](https://github.com/MBravoS/scicm/wiki/Quick-Start#using-the-colour-maps)

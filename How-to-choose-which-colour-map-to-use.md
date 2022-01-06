@@ -1,4 +1,4 @@
-## Brief overview of the importance of perceptually uniform colour maps
+## The purpose behind SciCM
 
 Before we present the design logic behind the colour maps included in SciCM, it's important to first establish why perceptually uniform colour maps are important for quantitative data visualisation.
 This will not be an exhaustive exploration of this topic but a quick primer, we highly recommend the sources linked in this [Wiki's home page](https://github.com/MBravoS/scicm/wiki) for a in-depth view on the topic.
@@ -12,9 +12,16 @@ It should be clear that, along the x-axis, the expectation is for the perceived 
 ![Kovesi (2015) sinusoidal ramp](https://raw.githubusercontent.com/MBravoS/scicm/devel_matias/images/use_examples/documentation_example_1.png)
 
 A perceptually non-uniform colour map then will introduce perceptual differences between fluctuations that are numerically the same.
-For the example below we have chosen two colour maps from matplotlib: nipy_spectral and magma.
+For the example below we have chosen two colour maps from _matplotlib_: nipy_spectral and magma.
 Note that we have flipped the test image along the vertical axis for the top panel, to provide an easier comparison with the bottom panel.
 The former is among the most perceptually non-uniform colour maps included in matplotlib, while the latter is among those that are perceptually uniform.
 The differences in uniformity should be clear, with nipy_spectral exaggerating the differences in the colour transitions while suppressing the differences elsewhere.
 
 ![Example of uniform and non-uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/devel_matias/images/use_examples/documentation_example_2.png)
+
+While it should now be obvious why perceptually uniform maps are important, for historical reasons the vast majority of colour maps offered in matplotlib are non-uniform.
+As of _matplotlib_ v3.5.1, 78 out of 83 available colour maps are non-uniform.
+This shortcoming has already been addressed by other packages, but to our knowledge only in a targeted manner.
+For example, [_cmocean_](https://github.com/matplotlib/cmocean) provides a good variety of oceanographic-centric colour maps, and [_CMasher_](https://github.com/1313e/CMasher) has focused on providing uniform alternatives to _matplotlib_'s "miscellaneous" colour maps (which includes the now-infamous jet).
+
+![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/devel_matias/images/use_examples/documentation_example_3.png)

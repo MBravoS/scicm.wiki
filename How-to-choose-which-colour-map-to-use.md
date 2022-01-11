@@ -39,8 +39,6 @@ It is our view that the choice of a uniform colour map should be an informed one
 Most of available packages have been designed to replace legacy non-uniform colour maps, which has lead to an relative sparsity of colour maps with small hue/chroma changes.
 This is one of the main design goals for _SciCM_, to increase the selection of "featureless" colour maps, which are those from the [Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps) and [Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps) colour map families in _SciCM_.
 
-![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_5.png)
-
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_6.png)
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_7.png)

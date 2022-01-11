@@ -60,7 +60,7 @@ While a somewhat similar effect can be reached through alpha compositing (i.e., 
 
 While the previous colour maps are designed to only small hue changes, there might be situations in which creating a larger visual contrast between high and low values would be justified.
 Such cases are the main motivation for the _Bichromatic_ and _Bichromatic (grey middle point)_ colour map sets.
-For the former, each colour map starts at one hue and ends at one of the neighbouring ones, which we have broadly defined in the _a\*b\*/C\*h°_ plane as blue-purple-magenta-red-orange-yellow-grean-teal-blue.
+For the former, each colour map starts at one hue and ends at one of the neighbouring ones, which we have broadly defined in the _a\*b\*_/_C\*h°_ plane as blue-purple-magenta-red-orange-yellow-grean-teal-blue.
 These colour maps have been designed such that the transition roughly lies at the middle of the colour map.
 The colour maps of the _Bichromatic (grey middle point)_ set offer a more precise transition, as they have been created using the diverging-continous colour map type in _viscm_.
 This ensures that the transition between one hue to the other lies exactly at the half of the colour map, with this transition point being a grey value (_a\*=b\*=0_ or _C\*=0_).
@@ -71,6 +71,20 @@ The following figures show examples from each of these colour maps sets.
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_10.png)
 
 ## Diverging colour maps
+
+A subset of the previous case are situations in which the data has one known critical value, in which case one might desire to display a sharper transition in the colour map.
+Such a sharp feature will introduce some level of non-uniformity to the colour map, which is the main trade-off of these colour maps (hence why we recommend their use in only specific cases).
+
+First, we offer two related colour map sets: _Diverging (black middle point)_ and _Diverging (white middle point)_.
+These two are non-uniform in that they are not monotonic in lightness, i.e., from 0 to 0.5 they decrease/increase in lightness, switching to increasing/decreasing from 0.5 to 1.
+_viscm_ offers a control over how close to lineal values close to the middle point are, for which we have opted for the highest value (i.e., ensure linearity close to transition).
+In our opinion, this is the only general choice, as choosing any degree of of non-linearity in the transition implies an assumption of how trustworthy small fluctuations around the middle point are (how much to hide those differences).
+An important aspect of these sets is that they depend on hue to distinguish each half, which makes them unreadable for people with monochromatic vision, though the included selection in _SciCM_ retains some level of distinction for most/all types of green-red colour blindness.
+
+Another option are colour maps that retain linearity in lightness but instead feature large discontinuity in the _a\*b\*_/_C\*h°_ plane.
+Such a colour map has the benefit of being unambiguous for any type of colour blindness, though the difference between each half may disappear. 
+While _SciCM_ does not currently include any such colour maps (though they are planned for a future update), they can be easily created using the colour manipulation tools included in _SciCM_ (`scicm.tools.merge` in particular) and the colour maps from the _Monochromatic_ set.
+The figure below show an example from the _Diverging (black middle point)_ and a custom map made from _Blue_ and _Red_.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_11.png)
 

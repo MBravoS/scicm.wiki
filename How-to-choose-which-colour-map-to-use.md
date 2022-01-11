@@ -92,9 +92,20 @@ The figure below show an example from the _Diverging (black middle point)_ and a
 
 ## Segmented colour maps
 
+We use a similar approach to produce a set of more niche colour maps, using discontinuities in the _a\*b\*_/_C\*h°_ plane to clearly demark specific values.
+All but one of the  colour maps in the _Segmented_ set are mixes of the _Stone_ colour map with the rest of the _Monochromatic_ set, which is done in such a way that the colour maps transition to grayscale at a value of 0.2, and then back to colour at a value of 0.8, highlighting the lower and upper quintile of the value range (named _colour2080_).
+We note that this choice is highly arbitrary, with other obvious choices being grayscales spans of 0.1-0.9 (upper and lower deciles) and 0.16-0.84 (>1 sigma from normal distribution centred at 0.5).
+The user should choose which one fits its purpose the better, we only provide this particular choice for convenience.
+We also provide a more complex segmented colour map, _Quartile_, in which the range is evenly divided in four colour segments, the order of which has been chosen so that the colour map remains fully readable for green-red colour blind people.
+The following figures shows two examples from this set.
+
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_12.png)
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_13.png)
+
+We should also remark that this colour maps highlight percentiles of the *range of the values*, not percentiles of the *value distribution*.
+To illustrate this point, the following figure shows on the left the 2D histogram of a symmetric 2D Normal distribution, from which it should be clear that the number of bins in the upper quartile (yellow) is significantly smaller than those in the lower quartile (purple).
+By performing a histogram equalisation to this data it is possible to visualise the quartile distributions of the bins, but we note that now the colour map doesn't reflect the true density of the distribution, just the relative ranking of the bins.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_14.png)
 

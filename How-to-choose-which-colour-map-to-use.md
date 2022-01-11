@@ -24,11 +24,20 @@ As of _matplotlib_ v3.5.1, 78 out of 83 available colour maps are non-uniform.
 This shortcoming has already been addressed by other packages, but to our knowledge only in a targeted manner.
 For example, [_cmocean_](https://github.com/matplotlib/cmocean) provides a good variety of oceanographic-centric colour maps, and [_CMasher_](https://github.com/1313e/CMasher) has focused on providing uniform alternatives to _matplotlib_'s "miscellaneous" colour maps (which includes the now-infamous jet).
 
-![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_3.png)
+While uniform colour maps are the appropriate type to use for the exploration of quantitative data, this does not mean that any two uniform maps provide the same visualisation of a given data set.
+The following images show as example the same data visualised with two colour maps: the _grayscale_ colour map from _cmocean_ and the _chroma_ colour map from _CMasher_.
+Our choice is not arbitrary, a greyscale is by definition the most "featureless" colour map possible, while _chroma_ was constructed with a strong change in hue as a function of lightness.
+This results in the chroma changes leading to the perception of different regions in the data which are not apparent in _grayscale_, which is not to suggest that _grayscale_ is the better colour map, but that different uniform colour maps can still lead to different interpretations.
 
-![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_4.png)
+![The effect of hue in uniform colour maps #1](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_3.png)
+
+![The effect of hue in uniform colour maps #2](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_4.png)
 
 ## Monochromatic colour maps
+
+It is our view that the choice of a uniform colour map should be an informed one, where the author consciously choses one that highlights the relevant aspects of the data, without misleading the reader by highlighting unintended value ranges of the data.
+Most of available packages have been designed to replace legacy non-uniform colour maps, which has lead to an relative sparsity of colour maps with small hue/chroma changes.
+This is one of the main design goals for _SciCM_, to increase the selection of "featureless" colour maps, which are those from the [Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps) and [Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps) colour map families in _SciCM_.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_5.png)
 

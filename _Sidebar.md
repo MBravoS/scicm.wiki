@@ -7,3 +7,7 @@
     * [Colour map manipulation tools](https://github.com/MBravoS/scicm/wiki/Code-Documentation#colour-map-manipulation-tools)
     * [Colour maps](https://github.com/MBravoS/scicm/wiki/Code-Documentation#colour-maps)
 * [How to choose which colour map to use](https://github.com/MBravoS/scicm/wiki/How-to-choose-which-colour-map-to-use)
+    * []()
+    * []()
+    * []()
+    * []()

@@ -38,10 +38,21 @@ This results in the chroma changes leading to the perception of different region
 It is our view that the choice of a uniform colour map should be an informed one, where the author consciously choses one that highlights the relevant aspects of the data, without misleading the reader by highlighting unintended value ranges of the data.
 Most of available packages have been designed to replace legacy non-uniform colour maps, which has lead to an relative sparsity of colour maps with small hue/chroma changes.
 This is one of the main design goals for _SciCM_, to increase the selection of "featureless" colour maps, which are those from the [Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps) and [Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps) colour map families in _SciCM_.
+Below we show an example from each family, _Blue_ and _SoftBlue_.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_6.png)
 
+The main difference between these two families of colour maps is the lightness dynamic range, with the _Monochromatic_ colour maps spanning a broader range than the _Soft_ colour maps.
+From the figure above it should be clear that a wider dynamic range leads to a more perceptible difference between small fluctuations.
+To further drive this point, the data used for the figure below contains a small amount of per-pixel scatter, which is less noticeable with _SoftBlue_ than _Blue_.
+Hence, for simple visualisations our suggestion is to pick a colour map from the _Monochromatic_ family over one from the _Soft_ family.
+
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_7.png)
+
+The main purpose of the _Soft_ family is to serve as an alternative to the _Monochromatic_ colour maps for which is easier to draw lines on top.
+The decreased dynamic range, combined with a reduction in chroma, means that there is a good variety of colours to choose for drawing lines on top.
+The figure below shows an example with a set of black contours drawn on top of _Blue_ and _SoftBlue_, from which is clear the trade-off being made.
+While a somewhat similar effect can be reached through alpha compositing (i.e., passing `alpha!=1` to the colour map object), this process is by definition non-linear in _L\*a\*b\*_/_L\*C\*h°_ space (the spaces that linearise uniform colour maps), so it is guaranteed to produce a non-uniform visualisation.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_8.png)
 

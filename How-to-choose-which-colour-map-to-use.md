@@ -111,7 +111,13 @@ By performing a histogram equalisation to this data it is possible to visualise 
 
 ## Miscellaneous colour maps
 
+The final set of colour maps included in _SciCM_ is a collection for a variety of niche uses.
+
 ### Cyclic colour maps
+
+Cyclic colour maps produce the same colour for values 0 and 1, which is particularly useful when visualising data that is cyclic in nature (e.g., angles).
+Such maps are commonly non-uniform, as only cyclic maps with a fixed lightness for all values (i.e., a isoluminant map), which would decrease the usability of the maps. 
+_SciCM_ includes two cyclic colour maps, _Day_ and _Night_, inspired by _twilight_ and _twilight\_shifted_ from _matplotlib_ but without the dead zone near the middle.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_15.png)
 
@@ -119,14 +125,27 @@ By performing a histogram equalisation to this data it is possible to visualise 
 
 ### Polychromatic colour maps
 
+While not the focus of _SciCM_, we include small set of "jet-like" uniform colour maps.
+The dynamic range of these colour maps is smaller than the _Monochromatic_, _Bichromatic_, and _Bichromatic (grey middle point)_, in an effort to maximise the chroma for all values.
+These colour maps are best used for colouring markers or lines.
+
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_17.png)
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_18.png)
 
 ### Isoluminant colour maps
 
+The last members of the _Miscellaneous_ set are two isoluminant maps: _iso\_1_ and _iso\_2_.
+These colour maps offer no change in lightness, hence small fluctuations in value become significantly hard to spot.
+We highlight this lower of the two following figures, were the only difference between the left and right panels is the addition of small random fluctuations on the right.
+
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_19.png)
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_20.png)
+
+These colour maps are best used in combination of relief shading, as the fixed lightness of the colour map makes the shading unambigous.
+In contrast, colour maps with lightness gradients can become hard to read, as a light area could be either due to the relief shading or a light colour from the map.
+We demonstrate a worst-case scenario on the left of the figure below, where the chosen colour map makes both shading and colour hard to read.
+In contrast, the panel on the right highlights the clarity provided by an isoluminant colour map.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_21.png)

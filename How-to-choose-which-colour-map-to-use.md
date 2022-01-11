@@ -37,19 +37,19 @@ This results in the chroma changes leading to the perception of different region
 
 It is our view that the choice of a uniform colour map should be an informed one, where the author consciously choses one that highlights the relevant aspects of the data, without misleading the reader by highlighting unintended value ranges of the data.
 Most of available packages have been designed to replace legacy non-uniform colour maps, which has lead to an relative sparsity of colour maps with small hue/chroma changes.
-This is one of the main design goals for _SciCM_, to increase the selection of "featureless" colour maps, which are those from the [Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps) and [Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps) colour map families in _SciCM_.
-Below we show an example from each family, _Blue_ and _SoftBlue_.
+This is one of the main design goals for _SciCM_, to increase the selection of "featureless" colour maps, which are those from the [Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps) and [Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps) colour map sets in _SciCM_.
+Below we show an example from each set, _Blue_ and _SoftBlue_.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_6.png)
 
-The main difference between these two families of colour maps is the lightness dynamic range, with the _Monochromatic_ colour maps spanning a broader range than the _Soft_ colour maps.
+The main difference between these two sets of colour maps is the lightness dynamic range, with the _Monochromatic_ colour maps spanning a broader range than the _Soft_ colour maps.
 From the figure above it should be clear that a wider dynamic range leads to a more perceptible difference between small fluctuations.
 To further drive this point, the data used for the figure below contains a small amount of per-pixel scatter, which is less noticeable with _SoftBlue_ than _Blue_.
-Hence, for simple visualisations our suggestion is to pick a colour map from the _Monochromatic_ family over one from the _Soft_ family.
+Hence, for simple visualisations our suggestion is to pick a colour map from the _Monochromatic_ set over one from the _Soft_ set.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_7.png)
 
-The main purpose of the _Soft_ family is to serve as an alternative to the _Monochromatic_ colour maps for which is easier to draw lines on top.
+The main purpose of the _Soft_ set is to serve as an alternative to the _Monochromatic_ colour maps for which is easier to draw lines on top.
 The decreased dynamic range, combined with a reduction in chroma, means that there is a good variety of colours to choose for drawing lines on top.
 The figure below shows an example with a set of black contours drawn on top of _Blue_ and _SoftBlue_, from which is clear the trade-off being made.
 While a somewhat similar effect can be reached through alpha compositing (i.e., passing `alpha!=1` to the colour map object), this process is by definition non-linear in _L\*a\*b\*_/_L\*C\*h°_ space (the spaces that linearise uniform colour maps), so it is guaranteed to produce a non-uniform visualisation.
@@ -57,6 +57,14 @@ While a somewhat similar effect can be reached through alpha compositing (i.e., 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_8.png)
 
 ## Bichromatic colour maps
+
+While the previous colour maps are designed to only small hue changes, there might be situations in which creating a larger visual contrast between high and low values would be justified.
+Such cases are the main motivation for the _Bichromatic_ and _Bichromatic (grey middle point)_ colour map sets.
+For the former, each colour map starts at one hue and ends at one of the neighbouring ones, which we have broadly defined in the _a\*b\*/C\*h°_ plane as blue-purple-magenta-red-orange-yellow-grean-teal-blue.
+These colour maps have been designed such that the transition roughly lies at the middle of the colour map.
+The colour maps of the _Bichromatic (grey middle point)_ set offer a more precise transition, as they have been created using the diverging-continous colour map type in _viscm_.
+This ensures that the transition between one hue to the other lies exactly at the half of the colour map, with this transition point being a grey value (_a\*=b\*=0_ or _C\*=0_).
+The following figures show examples from each of these colour maps sets.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_9.png)
 

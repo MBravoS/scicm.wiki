@@ -6,15 +6,17 @@ As mentioned in the README, installing SciCM is straightforward using _pip_, eit
 >pip install git+https://github.com/MBravoS/splotch.git@master
 ```
 
-We are planning to add scicm also to conda-forge in the near future.
+_Note, there are plans to also add scicm to conda-forge in the near future._
 
 ## Using the colour maps
-Upon importing, all colour maps are registered with _matplotlib_, so they are easily accesible by passing the corresponding name to any function that takes the `cmap` kwarg, e.g.: `cmap='scicm.Stone'`.
+Upon importing, all colour maps are registered with _matplotlib_, so they are easily accessible by passing the corresponding name (e.g. `cmap='scicm.Stone'`) to any function that takes a colour map argument (`cmap` or `c` in some cases such as `plt.scatter()`).
 Reversed versions of each colour map follow the same syntax as _matplotlib_, e.g., `cmap='scicm.Stone_r'`.
-Our diverging colour maps are unique in that they have duplicated access to their reverse forms, enabled by the fact that they are symmetric in lightness, with `cmap='scicm.BkR_r'` being equivalent to `cmap='scicm.RkB'`.
-While perhaps not necessary, we believe this is better than trying to remember which was the correct order for the colours, and yes, `cmap='scicm.RkB_r'` is the same as `cmap='scicm.BkR'`.
-The colour map objects are also accessible through the `scicm.cm` submodule, e.g., `scicm.cm.Stone` returns the colour map object for the Stone colour map.
-The following code snippet shows this different call methods in practise:
+
+Diverging colour maps are unique in that they have duplicated access to their reverse forms, enabled by the fact that they are symmetric in lightness, with `cmap='scicm.BkR_r'` being equivalent to `cmap='scicm.RkB'`.
+Although perhaps redundant, this is more user-friendly than remembering the correct ordering for the colour combinations, so yes, `cmap='scicm.RkB_r'` is the same as `cmap='scicm.BkR'`.
+
+The colour map objects are also directly accessible via the `scicm.cm` submodule. For example, `scicm.cm.Stone` returns the colour map object for the Stone colour map.
+The following code snippet shows these different call methods in practice:
 
 ```
 import scicm
@@ -46,9 +48,9 @@ plt.show()
 
 ## Using the colour map manipulation tools
 SciCM also includes three tools for colour map manipulation, all part of the `scicm.tools` submodule.
-All of these functions can take colour map objects or strings with the names registered with matplotlib.
-The simplest one is `scicm.tools.crop`, which takes one colour map and returns a cropped copy of it.
-In the following example we take a crop from the _matplotlib_ magma colour map.
+All of these functions accept colour map objects or strings for names that are registered with matplotlib.
+The simplest tool is `scicm.tools.crop`, which takes one colour map and returns a cropped version of it.
+In the following example, we take a crop of the _matplotlib_ magma colour map.
 
 ```
 shortMagma=scicm.tools.crop('magma',0.4,1.0)
@@ -71,7 +73,7 @@ plt.show()
 </p>
 
 Another tool is `scicm.tools.merge`, which takes _n_ number of colour maps and transitions from one to the next at the specified _n_-1 transition points.
-It is important to note that the product merging two perceptually uniform colour maps will likely not be perceptually uniform, so particular care must be taken when using this tool.
+It is important to note that the product of merging two perceptually uniform colour maps will likely not be perceptually uniform, so particular care must be taken when using this tool.
 For the example here, we are taking SciCM's BgreyY and PgreyG colour maps and merging them to produce a colour map that goes from blue to grey to green:
 
 ```
@@ -97,9 +99,9 @@ plt.show()
 </p>
 
 The last tool is `scicm.tools.stitch`, which is a generalised version of `scicm.tools.merge`.
-It allows to control the range taken from each colour map, which is then compresed or streched to span the specified range in the output colour map.
-Even more so than with `scicm.tools.merge`, this tools can easily lead to perceptually non-uniform colour maps, for those interested in using this tool we suggest first reading our design on colour map manipulation (coming soon).
-Here we give as example the creation of a version of SciCM's BkG with reduced dynamic range, using as source the RgreyB and PgreyG colour maps:
+It allows one to control the range taken from each colour map, which is then compressed or stretched to span the specified range in the output colour map.
+Even more so than with `scicm.tools.merge`, this tool can easily lead to perceptually non-uniform colour maps, for those interested in using this tool we suggest first reading our design on colour map manipulation (coming soon).
+Here we give as an example the creation of a version of SciCM's BkG with reduced dynamic range, using as source the RgreyB and PgreyG colour maps:
 ```
 diverging_BgreyG=scicm.tools.stitch(['scicm.RgreyB_r','scicm.PgreyG'],[[0,0.5],[0.5,1]],[0.5],
                                     name_newcmap='custom.diverging_BgreyG')

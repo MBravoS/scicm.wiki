@@ -149,3 +149,5 @@ We demonstrate a worst-case scenario on the left of the figure below, where the 
 In contrast, the panel on the right highlights the clarity provided by an isoluminant colour map.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_21.png)
+
+While not meant as a guide, the Jupyter notebook used to generate these examples is included in the [SciCM repository](https://github.com/MBravoS/scicm/blob/v0.9.0/images/Documentation_images.ipynb).

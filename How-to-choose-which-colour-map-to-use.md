@@ -22,7 +22,7 @@ The differences in uniformity should be clear, with _nipy\_spectral_ exaggeratin
 While it should now be obvious why perceptually uniform maps are important, for historical reasons the vast majority of colour maps offered in matplotlib are non-uniform.
 As of _matplotlib_ v3.5.1, 78 out of 83 available colour maps are non-uniform.
 This shortcoming has already been addressed by other packages, but to our knowledge only in a targeted manner.
-For example, [_cmocean_](https://github.com/matplotlib/cmocean) provides a good variety of oceanographic-centric colour maps, and [_CMasher_](https://github.com/1313e/CMasher) has focused on providing uniform alternatives to _matplotlib_'s "miscellaneous" colour maps (which includes the now-infamous jet).
+For example, [_cmocean_](https://github.com/matplotlib/cmocean) provides a good variety of oceanographic-centric colour maps, and [_CMasher_](https://github.com/1313e/CMasher) has focused on providing uniform alternatives to _matplotlib_'s "miscellaneous" colour maps (which includes the now-infamous _jet_).
 
 While uniform colour maps are the appropriate type to use for the exploration of quantitative data, this does not mean that any two uniform maps provide the same visualisation of a given data set.
 The following images show as example the same data visualised with two colour maps: the _grayscale_ colour map from _cmocean_ and the _chroma_ colour map from _CMasher_.

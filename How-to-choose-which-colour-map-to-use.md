@@ -12,10 +12,10 @@ It should be clear that, along the x-axis, the expectation is for the perceived 
 ![Kovesi (2015) sinusoidal ramp](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_1.png)
 
 A perceptually non-uniform colour map then will introduce perceptual differences between fluctuations that are numerically the same.
-For the example below we have chosen two colour maps from _matplotlib_: nipy_spectral and magma.
+For the example below we have chosen two colour maps from _matplotlib_: _nipy\_spectral_ and _magma_.
 Note that we have flipped the test image along the vertical axis for the top panel, to provide an easier comparison with the bottom panel.
 The former is among the most perceptually non-uniform colour maps included in matplotlib, while the latter is among those that are perceptually uniform.
-The differences in uniformity should be clear, with nipy_spectral exaggerating the differences in the colour transitions while suppressing the differences elsewhere.
+The differences in uniformity should be clear, with _nipy\_spectral_ exaggerating the differences in the colour transitions while suppressing the differences elsewhere.
 
 ![Example of uniform and non-uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_2.png)
 

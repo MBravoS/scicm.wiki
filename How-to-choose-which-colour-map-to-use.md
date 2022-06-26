@@ -83,8 +83,8 @@ An important aspect of these sets is that they depend on hue to distinguish each
 
 Another option is colour maps that retain linearity in lightness but instead feature large discontinuity in the _a\*b\*_/_C\*h°_ plane.
 Such a colour map has the benefit of being unambiguous for any type of colour blindness, though the difference between each half may disappear. 
-While _SciCM_ does not currently include any such colour maps (though they are planned for a future update), they can be easily created using the colour manipulation tools included in _SciCM_ (`scicm.tools.merge` in particular) and the colour maps from the _Monochromatic_ set.
-The figure below shows an example from the _Diverging (black middle point)_ and a custom map made from _Blue_ and _Red_.
+These colour maps are part of the _Diverging_ set in _SciCM_.
+The figure below shows blue-red colour map examples from the _Diverging_ and _Diverging (black middle point)_ sets.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_10.png)
 

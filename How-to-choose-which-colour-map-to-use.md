@@ -37,21 +37,21 @@ The result is that changes in _chroma_ lead to the perception of different regio
 
 It is our view that the choice of a uniform colour map should be an informed one, where the author consciously chooses one that fairly highlights the relevant aspects of the data, without misleading the reader by accentuating certain value ranges in the data.
 The majority of available packages have been designed to replace legacy non-uniform colour maps, which has led to a relative sparsity of colour maps with small hue/chroma variations.
-This is one of the main design goals for _SciCM_: to increase the selection of "featureless" colour maps, which are those from the set of [Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps) colourmaps and their [Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps) variants in _SciCM_.
-Below we show an example from each set, _Blue_ and _SoftBlue_.
+This is one of the main design goals for _SciCM_: to increase the selection of "featureless" colour maps, which are those from the set of _[Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps)_ colourmaps and their _[Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps)_ variants in _SciCM_.
+Below we show an example from each set, _[Blue](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmblue)_ and _[SoftBlue](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftblue)_.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_5.png)
 
-The main difference between the two sets of colour maps is the dynamic range of lightness, with the _Monochromatic_ colour maps spanning a broader range than the _Soft_ colour maps.
+The main difference between the two sets of colour maps is the dynamic range of lightness, with the _[Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps)_ colour maps spanning a broader range than the _[Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps)_ colour maps.
 From the figure above it should be clear that a wider dynamic range leads to a more perceptible difference between small fluctuations.
-Furthermore, the data used for the figure below contains a small amount of per-pixel scatter, which is less noticeable with _SoftBlue_ than _Blue_.
-Hence, for simple visualisations, it is recommended to pick a colour map from the _Monochromatic_ set over one from the _Soft_ set.
+Furthermore, the data used for the figure below contains a small amount of per-pixel scatter, which is less noticeable with _[SoftBlue](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftblue)_ than _[Blue](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmblue)_.
+Hence, for simple visualisations, it is recommended to pick a colour map from the _[Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps)_ set over one from the _[Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps)_ set.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_6.png)
 
-The main purpose of the _Soft_ set is to serve as an alternative to the _Monochromatic_ colour maps for which is easier to draw lines on top.
+The main purpose of the _[Soft](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps)_ set is to serve as an alternative to the _[Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps)_ colour maps for which is easier to draw lines on top.
 The decreased dynamic range, combined with a reduction in chroma, means that there is a good variety of colours to choose from for drawing additional contours and markers on top.
-The figure below shows an example with a set of black contours drawn on top of _Blue_ and _SoftBlue_, from which it is clear where the trade-off is being made.
+The figure below shows an example with a set of black contours drawn on top of _[Blue](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmblue)_ and _[SoftBlue](https://github.com/MBravoS/scicm/wiki/Soft-colour-maps#scicmcmsoftblue)_, from which it is clear where the trade-off is being made.
 While a somewhat similar effect can be reached through alpha compositing (i.e., passing `alpha!=1` to the colour map object), this process is by definition non-linear in _L\*a\*b\*_/_L\*C\*h°_ space (the spaces that linearise uniform colour maps), so it is guaranteed to produce a non-uniform visualisation.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_7.png)
@@ -59,10 +59,10 @@ While a somewhat similar effect can be reached through alpha compositing (i.e., 
 ## Bichromatic colour maps
 
 While the previous colour maps are designed to only small hue changes, there might be situations in which creating a larger visual contrast between high and low values would be justified.
-Such cases are the main motivation for the _Bichromatic_ and _Bichromatic (grey middle point)_ colour map sets.
+Such cases are the main motivation for the _[Bichromatic](https://github.com/MBravoS/scicm/wiki/Bichromatic-colour-maps)_ and _[Bichromatic (grey middle point)](https://github.com/MBravoS/scicm/wiki/Bichromatic-(grey-midpoint)-colour-maps)_ colour map sets.
 For the former, each colour map starts at one hue and ends at one of the neighbouring ones, which we have broadly defined in the _a\*b\*_/_C\*h°_ plane as blue-purple-magenta-red-orange-yellow-green-teal-blue.
 These colour maps have been designed such that the transition roughly lies at the middle of the colour map.
-The colour maps of the _Bichromatic (grey middle point)_ set offer a more precise transition, as they have been created using the diverging-continuous colour map type in _viscm_.
+The colour maps of the _[Bichromatic (grey middle point)](https://github.com/MBravoS/scicm/wiki/Bichromatic-(grey-midpoint)-colour-maps)_ set offer a more precise transition, as they have been created using the diverging-continuous colour map type in _viscm_.
 This ensures that the transition between one hue to the other lies exactly at the half of the colour map, with this transition point being a grey value (_a\*=b\*=0_ or _C\*=0_).
 The following figures show examples from each of these colour maps sets.
 
@@ -75,7 +75,7 @@ The following figures show examples from each of these colour maps sets.
 A subset of the previous case are situations in which the data has one known critical value, in which case one might desire to display a sharper transition in the colour map.
 Such a sharp feature will introduce some level of non-uniformity to the colour map, which is the main trade-off of these colour maps (hence why we recommend their use in only specific cases).
 
-First, we offer two related colour map sets: _Diverging (black middle point)_ and _Diverging (white middle point)_.
+First, we offer two related colour map sets: _[Diverging (black middle point)](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps)_ and _[Diverging (white middle point)](https://github.com/MBravoS/scicm/wiki/Diverging-(white-midpoint)-colour-maps)_.
 These two are non-uniform in that they are not monotonic in lightness, i.e., from 0 to 0.5 they decrease/increase in lightness, switching to increasing/decreasing from 0.5 to 1.
 _viscm_ offers a control over how close to lineal values close to the middle point are, for which we have opted for the highest value (i.e., ensure linearity close to transition).
 In our opinion, this is the only general choice, as choosing any degree of of non-linearity in the transition implies an assumption of how trustworthy small fluctuations around the middle point are (how much to hide those differences).
@@ -83,8 +83,8 @@ An important aspect of these sets is that they depend on hue to distinguish each
 
 Another option is colour maps that retain linearity in lightness but instead feature large discontinuity in the _a\*b\*_/_C\*h°_ plane.
 Such a colour map has the benefit of being unambiguous for any type of colour blindness, though the difference between each half may disappear. 
-These colour maps are part of the _Diverging_ set in _SciCM_.
-The figure below shows blue-red colour map examples from the _Diverging_ and _Diverging (black middle point)_ sets.
+These colour maps are part of the _[Diverging](https://github.com/MBravoS/scicm/wiki/Diverging-colour-maps)set_ in _SciCM_.
+The figure below shows blue-red colour map examples from the _[Diverging](https://github.com/MBravoS/scicm/wiki/Diverging-colour-maps)_ and _[Diverging (black middle point)](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps)_ sets.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_10.png)
 
@@ -93,10 +93,10 @@ The figure below shows blue-red colour map examples from the _Diverging_ and _Di
 ## Segmented colour maps
 
 We use a similar approach to produce a set of more niche colour maps, using discontinuities in the _a\*b\*_/_C\*h°_ plane to clearly demark specific values.
-All but one of the colour maps in the _Segmented_ set are mixes of the _Stone_ colour map with the rest of the _Monochromatic_ set, which is done in such a way that the colour maps transition to grayscale at a value of 0.2, and then back to colour at a value of 0.8, highlighting the lower and upper quintile of the value range (named _colour2080_).
+All but one of the colour maps in the _[Segmented](https://github.com/MBravoS/scicm/wiki/Segmented-colour-maps)_ set are mixes of the _[Stone](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps#scicmcmstone)_ colour map with the rest of the _[Monochromatic](https://github.com/MBravoS/scicm/wiki/Monochromatic-colour-maps)_ set, which is done in such a way that the colour maps transition to grayscale at a value of 0.2, and then back to colour at a value of 0.8, highlighting the lower and upper quintile of the value range (named _colour2080_).
 We note that this choice is highly arbitrary, with other obvious choices being grayscales spans of 0.1-0.9 (upper and lower deciles) and 0.16-0.84 (>1 sigma from a normal distribution centred at 0.5).
 The user should choose which one fits its purpose the better, we only provide this particular choice for convenience.
-We also provide a more complex segmented colour map, _Quartile_, in which the range is evenly divided in four colour segments, the order of which has been chosen so that the colour map remains fully readable for green-red colour blind people.
+We also provide a more complex segmented colour map, _[Quartile](https://github.com/MBravoS/scicm/wiki/Segmented-colour-maps#scicmcmquartile)_, in which the range is evenly divided in four colour segments, the order of which has been chosen so that the colour map remains fully readable for green-red colour blind people.
 The following figures show two examples from this set.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_12.png)
@@ -117,7 +117,7 @@ The final set of colour maps included in _SciCM_ is a collection for a variety o
 
 Cyclic colour maps produce the same colour for values 0 and 1, which is particularly useful when visualising data that is cyclic in nature (e.g., angles).
 Such maps are commonly non-uniform, as only cyclic maps with a fixed lightness for all values (i.e., an isoluminant map), which would decrease the usability of the maps. 
-_SciCM_ includes two cyclic colour maps, _Day_ and _Night_, inspired by _twilight_ and _twilight\_shifted_ from _matplotlib_ but without the dead zone near the middle.
+_SciCM_ includes two cyclic colour maps, _[Day](https://github.com/MBravoS/scicm/wiki/Miscellaneous-colour-maps#scicmcmday)_ and _[Night](https://github.com/MBravoS/scicm/wiki/Miscellaneous-colour-maps#scicmcmnight)_, inspired by _twilight_ and _twilight\_shifted_ from _matplotlib_ but without the dead zone near the middle.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_15.png)
 
@@ -126,7 +126,7 @@ _SciCM_ includes two cyclic colour maps, _Day_ and _Night_, inspired by _twiligh
 ### Polychromatic colour maps
 
 While not the focus of _SciCM_, we include a small set of "jet-like" uniform colour maps.
-The dynamic range of these colour maps is smaller than the _Monochromatic_, _Bichromatic_, and _Bichromatic (grey middle point)_, in an effort to maximise the chroma for all values.
+The dynamic range of these colour maps is smaller than the _[Monochromatic](https://github.com/MBravoS/scicm/wiki/Monoch-colour-maps)_, _[Bichromatic](https://github.com/MBravoS/scicm/wiki/Bichromatic-colour-maps)_, and _[Bichromatic (grey middle point)](https://github.com/MBravoS/scicm/wiki/Bichromatic-(grey-midpoint)-colour-maps)_, in an effort to maximise the chroma for all values.
 These colour maps are best used for colouring markers or lines.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_17.png)
@@ -135,7 +135,7 @@ These colour maps are best used for colouring markers or lines.
 
 ### Isoluminant colour maps
 
-The last members of the _Miscellaneous_ set are two isoluminant maps: _iso\_1_ and _iso\_2_.
+The last members of the _[Miscellaneous](https://github.com/MBravoS/scicm/wiki/Miscellaneous-colour-maps)_ set are two isoluminant maps: _[iso\_1](https://github.com/MBravoS/scicm/wiki/Miscellaneous-colour-maps#scicmcmiso_1)_ and _[iso\_2](https://github.com/MBravoS/scicm/wiki/Miscellaneous-colour-maps#scicmcmiso_2)_.
 These colour maps offer no change in lightness, hence small fluctuations in value become significantly hard to spot.
 We highlight this lower of the two following figures, where the only difference between the left and right panels is the addition of small random fluctuations on the right.
 

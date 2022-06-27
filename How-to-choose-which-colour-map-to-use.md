@@ -83,7 +83,8 @@ An important aspect of these sets is that they depend on hue to distinguish each
 
 Another option is colour maps that retain linearity in lightness but instead feature large discontinuity in the _a\*b\*_/_C\*h°_ plane.
 Such a colour map has the benefit of being unambiguous for any type of colour blindness, though the difference between each half may disappear. 
-These colour maps are part of the _[Diverging](https://github.com/MBravoS/scicm/wiki/Diverging-colour-maps)set_ in _SciCM_.
+These colour maps are part of the _[Diverging](https://github.com/MBravoS/scicm/wiki/Diverging-colour-maps)_ set in _SciCM_.
+As with the other two diverging colour map sets in _SciCM_, all of the colour maps included in the _[Diverging](https://github.com/MBravoS/scicm/wiki/Diverging-colour-maps)_ set have been chosen to retain a good level of perceptual separation for green-red colour blindness.
 The figure below shows blue-red colour map examples from the _[Diverging](https://github.com/MBravoS/scicm/wiki/Diverging-colour-maps)_ and _[Diverging (black middle point)](https://github.com/MBravoS/scicm/wiki/Diverging-(black-midpoint)-colour-maps)_ sets.
 
 ![The effect of chroma in uniform colour maps](https://raw.githubusercontent.com/MBravoS/scicm/master/images/use_examples/documentation_example_10.png)

@@ -1,4 +1,4 @@
-## scicm.tools.crop(cmapin,vmin=0.0,vmax=1.0,name_newcmap=None) [[source]](https://github.com/MBravoS/scicm/blob/master/scicm/tools.py#L7)
+## scicm.tools.crop(cmapin,vmin=0.0,vmax=1.0,name_newcmap=None) [[source]](https://github.com/MBravoS/scicm/blob/master/scicm/tools.py#L9)
 
 Crop colour map between vmin/vmax values. Can also register the new colour map with _matplotlib_.
 
@@ -26,7 +26,7 @@ Call signature:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Colour map object with the new colour map.
 
 <br><br>
-## scicm.tools.stitch(cmapinlist,vlims,tpoints,name_newcmap='newcmap') [[source]](https://github.com/MBravoS/scicm/blob/master/scicm/tools.py#L41)
+## scicm.tools.stitch(cmapinlist,vlims,tpoints,name_newcmap='newcmap') [[source]](https://github.com/MBravoS/scicm/blob/master/scicm/tools.py#L58)
 
 Crop colour map between vmin/vmax values. Can also register the new colour map with matplotlib.
 
@@ -58,7 +58,7 @@ Call signature:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Colour map object with the new colour map.
 
 <br><br>
-## scicm.tools.merge(cmapinlist,tpoints,name_newcmap='newcmap') [[source]](https://github.com/MBravoS/scicm/blob/master/scicm/tools.py#L103)
+## scicm.tools.merge(cmapinlist,tpoints,name_newcmap='newcmap') [[source]](https://github.com/MBravoS/scicm/blob/master/scicm/tools.py#L138)
 
 Merge together the selected crops from the given list of colour maps. Can also register the new colour map with matplotlib. This is a light wrapper around scicm.tools.stitch, which uses the transition points as the vmin/vmax values to crop each input colour map.
 
